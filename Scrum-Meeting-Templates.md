@@ -1,3 +1,7 @@
+
+<img width="858" alt="agile-iteration-lifecycle" src="https://user-images.githubusercontent.com/2255248/198706660-257c9e9b-20d6-4dd3-b410-19d9049c5dc3.png">
+
+
 # Sprint Review
 
 Bi-weekly review of progress on platform development.
