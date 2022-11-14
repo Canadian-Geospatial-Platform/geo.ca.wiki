@@ -1,4 +1,4 @@
-Nov 14-25
+# Sprint #1 Goals Nov 14-25
 
 Goals:
 - Release 1.0.5 on 14th (all)
