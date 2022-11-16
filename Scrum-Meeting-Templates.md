@@ -35,7 +35,7 @@ Regular progress check-in on development activities.
 
 Core development team: response is mandatory. 
 
-Please provide the answers to the questions below in Slack in the `end-of-day-reports` channel.
+Please provide the answers to the bullets below in Slack in the `end-of-day-reports` channel.
 
 Template:
 * Working on:
