@@ -33,13 +33,13 @@ Agenda:
 
 Regular progress check-in on development activities.
 
-Core development team attendance is mandatory. 
+Core development team: response is mandatory. 
 
-If attendance is not possible please provide the answers to the questions below via email to `<insert email>` or in Slack in the `scrum` channel prior to the meeting.
+Please provide the answers to the questions below in Slack in the `end-of-day-reports` channel.
 
-Agenda:
-* What have you worked on since we last met?
-* What will you work on today?
-* Is there anything blocking your progress?
-* Anything to add to the backlog?
+Template:
+* Working on:
+* Blockages:
+* Next up:
+* Other: 
 
