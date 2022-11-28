@@ -2,9 +2,12 @@
 
 ### Goals
 
+All
 * Release 1.0.5 on 14t (All)
 * Testing Python 3 scripts (Sean)
 * Updating GeoBase community (Sean)
+
+
 Bo
 * Popularity user story 
 * pygeoapi, get it written up somewhere
