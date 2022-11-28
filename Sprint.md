@@ -2,7 +2,7 @@
 
 ## Goals
 
-| Name       | Planning         | Done          | Review 
+| Name       | Task       | Done          | Review Notes
 | ---------- | ------------- | ------------- | ----------- |
 | All        | Release 1.0.5 on 14th   | :white_check_mark: | 
 | Sean       | Testing Python 3 scripts  <br /> Updating GeoBase Community  | ✅  <br /> ✅ | CCOG link and accordions added to GeoBase Community page
@@ -26,10 +26,10 @@
 
 ## Goals
 
-| Name       | Task          |
-| ---------- | ------------- |
+| Name       | Task          | Done        | Review Notes
+| ---------- | ------------- |------------ |------------ |
 | All        | n/a   |
-| Sean       | Update script for bounding boxes- update to Python 3.7 <br /> GeoBase Community - single page design <br /> FHIMP - sent off what is needed to Johann, follow ups to come   |
+| Sean       | Update script for bounding boxes- update to Python 3.7 <br /> GeoBase Community - single page design <br /> FHIMP - sent off what is needed to Johann, follow ups to come   | 
 | Bo         | pygeoapi - update <br /> Finishing up interviews for contractors and coordinating their work <br /> Bug fixes on the metadata details page |
 | Pascal     | Modify Athena query lambda <br /> Sign in Canada - keep pushing forward   |
 | Xinli      | Updating / finishing STAC to GeoCore <br /> Demo STAC <br /> Work on lambda for similarity engine|
