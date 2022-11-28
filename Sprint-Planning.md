@@ -2,39 +2,28 @@
 
 ### Goals
 
-All
-* Release 1.0.5 on 14t 
-
-Sean
-* Testing Python 3 scripts 
-* Updating GeoBase community 
-
-Bo
-* Popularity user story 
-* pygeoapi, get it written up somewhere
-
-Pascal
-* Bringing geocore translation lambda to prod 
-
-Xinli
-* User story for stac translation
-* User story for similarity engine  
-* Write overarching user stories in geo.ca repo 
-
-Chris
-* Community API done 
-* User dashboard 
-
-Joost
-* PMO reporting 
-
-Eleni
-* ZenHub organizing  
+| Name       | Task          |
+| ---------- | ------------- |
+| All        | Release 1.0.5 on 14t   |
+| Sean       | Testing Python 3 scripts <br /> Updating GeoBase Community  |
+| Bo         | Popularity user story <br /> pygeoapi - Needs to be written up |
+| Pascal     | Bring geocore translation lambda to prod   |
+| Xinli      | Write user story for STAC translation <br /> Write user story for similarity engine |
+| Chris      | Community API done <br /> User dashboard |
+| Dennis     |   |
+| Joost      | PMO reporting  |
+| Eleni      | Organizing ZenHub |
 
 ### Demos
-- stac translation progress (Xinli)
-- GeoBase community progress (Sean) 
-- pygeoapi (Bo)
+
+
+
+| Name       | Task          |
+| ---------- | ------------- |
+| Xinli      | STAC translation progress   |
+| Sean       | GeoBase community progress |
+| Bo         |  pygeoapi  |
+
 
 
 # Sprint 2 (Nov 28 - Dec 9)
