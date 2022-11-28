@@ -62,6 +62,7 @@ Xinli
 Chris 
 * User API 
 * API documentation up and published 
+* Translation API
 
 Dennis
 * Single sign on 
