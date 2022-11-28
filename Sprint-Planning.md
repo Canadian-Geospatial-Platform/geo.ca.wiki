@@ -16,9 +16,7 @@
 
 ## Demos
 
-
-
-| Name       | Task          |
+| Name       | Demo          |
 | ---------- | ------------- |
 | Xinli      | STAC translation progress   |
 | Sean       | GeoBase community progress |
@@ -28,42 +26,23 @@
 
 # Sprint 2 (Nov 28 - Dec 9)
 
-### Goals
-Sean 
-* Update script for bounding boxes- update to Python 3.7
-* GeoBase community - single page design 
-* FHIMP - sent off what is needed for community to Johann, follow ups to come 
+## Goals
 
-Pascal
-* Modify Athena query lambda 
-* Sign in Canada - keep pushing forward 
+| Name       | Task          |
+| ---------- | ------------- |
+| All        | n/a   |
+| Sean       | Update script for bounding boxes- update to Python 3.7 <br /> GeoBase Community - single page design <br /> FHIMP - sent off what is needed to Johann, follow ups to come   |
+| Bo         | pygeoapi - update <br /> Finishing up interviews for contractors and coordinating their work <br /> Bug fixes on the metadata details page |
+| Pascal     | Modify Athena query lambda <br /> Sign in Canada - keep pushing forward   |
+| Xinli      | Updating / finishing STAC to GeoCore <br /> Demo STAC <br /> Work on lambda for similarity engine|
+| Chris      | User API <br /> API documentation up and published <br /> Translation API|
+| Dennis     | Single sign on   |
+| Joost      | Continue going through GitHub <br /> Lighthouse test  |
+| Eleni      | Organizing GitHub ZenHub <br /> Geo.ca Roadmap |
+ 
 
-Bo 
-* pygeoapi - update it 
-* Finishing up interviews for contractors and coordinating their work 
-* Bug fixes on the metadata details page
+## Demos 
 
-Xinli 
-* Updating / finishing STAC to GeoCore
-* Demo STAC 
-* Work on lambda for similarity engine 
 
-Chris 
-* User API 
-* API documentation up and published 
-* Translation API
-
-Dennis
-* Single sign on 
-
-Joost
-* Continue going through GitHub 
-* Lighthouse test 
-
-Eleni 
-* GitHub / ZenHub organization 
-* Roadmap 
-
-### Demos 
 * Bounding Box demo (Sean) 
 * Popularity filtering (Bo) 
