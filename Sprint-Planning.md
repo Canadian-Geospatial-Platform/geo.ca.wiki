@@ -1,4 +1,4 @@
-# Sprint 1 (Nov 14-25)
+# Sprint 1 (Nov 14 - 25)
 
 ### Goals
 
