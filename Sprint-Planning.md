@@ -4,7 +4,7 @@
 
 | Name       | Task          |
 | ---------- | ------------- |
-| All        | Release 1.0.5 on 14t   |
+| All        | Release 1.0.5 on 14th   |
 | Sean       | Testing Python 3 scripts <br /> Updating GeoBase Community  |
 | Bo         | Popularity user story <br /> pygeoapi - Needs to be written up |
 | Pascal     | Bring geocore translation lambda to prod   |
