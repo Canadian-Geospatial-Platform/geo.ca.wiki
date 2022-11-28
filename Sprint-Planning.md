@@ -1,6 +1,6 @@
 # Sprint 1 (Nov 14-25)
 
-### Goals:
+### Goals
 All
 - Release 1.0.5 on 14t
 Sean
@@ -23,7 +23,7 @@ Joost
 Eleni
 - ZenHub organizing  
 
-### Demos:
+### Demos
 - stac translation progress (Xinli)
 - GeoBase community progress (Sean) 
 - pygeoapi (Bo)
@@ -31,7 +31,7 @@ Eleni
 
 # Sprint 2 (Nov 28 - Dec 9)
 
-### Sprint Goals
+### Goals
 Sean 
 - Update script for bounding boxes- update to Python 3.7
 - GeoBase community - single page design 
@@ -59,7 +59,7 @@ Eleni
 - GitHub / ZenHub organization 
 - Roadmap 
 
-### Demos: 
+### Demos 
 - Bounding Box demo (Sean) 
 - Popularity filtering (Bo) 
 
