@@ -78,6 +78,3 @@ Eleni
 ### Demos 
 * Bounding Box demo (Sean) 
 * Popularity filtering (Bo) 
-
-
-***
