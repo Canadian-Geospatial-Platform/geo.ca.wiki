@@ -2,17 +2,15 @@
 
 ### Goals
 All
-
-- Release 1.0.5 on 14t
+* Release 1.0.5 on 14t
 Sean
-- Testing Python 3 scripts 
-- Updating GeoBase community 
+* Testing Python 3 scripts 
+* Updating GeoBase community 
 Bo
-
-- Popularity user story 
-- pygeoapi, get it written up somewhere
+* Popularity user story 
+* pygeoapi, get it written up somewhere
 Pascal
-- Bringing geocore translation lambda to prod 
+* Bringing geocore translation lambda to prod 
 Xinli
 - User story for stac translation
 - User story for similarity engine  
