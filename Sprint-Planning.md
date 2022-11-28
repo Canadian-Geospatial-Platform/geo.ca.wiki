@@ -1,11 +1,10 @@
 # Sprint 1 (Nov 14-25)
 
 ### Goals
-All
-* Release 1.0.5 on 14t
-Sean
-* Testing Python 3 scripts 
-* Updating GeoBase community 
+
+* Release 1.0.5 on 14t (All)
+* Testing Python 3 scripts (Sean)
+* Updating GeoBase community (Sean)
 Bo
 * Popularity user story 
 * pygeoapi, get it written up somewhere
