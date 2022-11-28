@@ -9,23 +9,27 @@ Sean
 * Testing Python 3 scripts 
 * Updating GeoBase community 
 
-
 Bo
 * Popularity user story 
 * pygeoapi, get it written up somewhere
+
 Pascal
 * Bringing geocore translation lambda to prod 
+
 Xinli
-- User story for stac translation
-- User story for similarity engine  
-- Write overarching user stories in geo.ca repo 
+* User story for stac translation
+* User story for similarity engine  
+* Write overarching user stories in geo.ca repo 
+
 Chris
-- Community api done 
-- User dashboard 
+* Community API done 
+* User dashboard 
+
 Joost
-- PMO reporting (Joost) 
+* PMO reporting 
+
 Eleni
-- ZenHub organizing  
+* ZenHub organizing  
 
 ### Demos
 - stac translation progress (Xinli)
