@@ -16,11 +16,9 @@
 
 ## Demos
 
-| Name       | Demo          |
-| ---------- | ------------- |
-| Xinli      | STAC translation progress   |
-| Sean       | GeoBase community progress |
-| Bo         |  pygeoapi  |
+* STAC translation progress (Xinli)
+* GeoBase Community progress (Sean)
+* pygeoapi (Bo)
 
 
 
