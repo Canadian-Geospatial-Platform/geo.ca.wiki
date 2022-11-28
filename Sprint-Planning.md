@@ -41,33 +41,40 @@ Eleni
 
 ### Goals
 Sean 
-- Update script for bounding boxes- update to Python 3.7
-- GeoBase community - single page design 
-- FHIMP - sent off what is needed for community to Johann, follow ups to come 
+* Update script for bounding boxes- update to Python 3.7
+* GeoBase community - single page design 
+* FHIMP - sent off what is needed for community to Johann, follow ups to come 
+
 Pascal
-- Modify Athena query lambda 
-- Sign in Canada - keep pushing forward 
+* Modify Athena query lambda 
+* Sign in Canada - keep pushing forward 
+
 Bo 
-- pygeoapi - update it 
-- Finishing up interviews for contractors and coordinating their work 
-- Bug fixes on the metadata details page
+* pygeoapi - update it 
+* Finishing up interviews for contractors and coordinating their work 
+* Bug fixes on the metadata details page
+
 Xinli 
-- Updating / finishing STAC to GeoCore
-- Demo STAC 
-- Work on lambda for similarity engine 
+* Updating / finishing STAC to GeoCore
+* Demo STAC 
+* Work on lambda for similarity engine 
+
 Chris 
-- User api 
-- api documentation up and published 
+* User API 
+* API documentation up and published 
+
 Dennis
-- Single sign on 
+* Single sign on 
+
 Joost
-- continue going through GitHub 
-- Lighthouse test 
+* Continue going through GitHub 
+* Lighthouse test 
+
 Eleni 
-- GitHub / ZenHub organization 
-- Roadmap 
+* GitHub / ZenHub organization 
+* Roadmap 
 
 ### Demos 
-- Bounding Box demo (Sean) 
-- Popularity filtering (Bo) 
+* Bounding Box demo (Sean) 
+* Popularity filtering (Bo) 
 
