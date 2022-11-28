@@ -1,6 +1,6 @@
 # Sprint 1 (Nov 14 - 25)
 
-### Goals
+## Goals
 
 | Name       | Task          |
 | ---------- | ------------- |
@@ -14,7 +14,7 @@
 | Joost      | PMO reporting  |
 | Eleni      | Organizing ZenHub |
 
-### Demos
+## Demos
 
 
 
