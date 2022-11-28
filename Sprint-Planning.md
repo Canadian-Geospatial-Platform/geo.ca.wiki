@@ -22,3 +22,43 @@ Demos:
 
 
 # Sprint 2 (Nov 28 - Dec 9)
+
+Sprint Goals
+Sean 
+- Update script for bounding boxes- update to Python 3.7
+- GeoBase community - single page design 
+- FHIMP - sent off what is needed for community to Johann, follow ups to come 
+
+Pascal
+- Modify Athena query lambda 
+- Sign in Canada - keep pushing forward 
+
+Bo 
+- pygeoapi - update it 
+- finishing up interviews for contractors and coordinating their work 
+
+Xinli 
+- updating / finishing geocore 
+- demo stac 
+- work on lambda for similarity engine 
+
+Chris 
+- User api 
+- api documentation up and published 
+
+Dennis
+- Single sign on 
+
+Joost
+- continue going through GitHub 
+- Lighthouse test 
+
+Eleni 
+- GitHub / ZenHub organization 
+- Roadmap 
+
+
+Demos: 
+- Bounding Box demo (Sean) 
+- Popularity filtering (Bo) 
+
