@@ -19,3 +19,6 @@ Demos:
 - stac translation progress (xinli)
 - GeoBase community progress (sean) 
 - pygeoapi (Bo)
+
+
+# Sprint 2 (Nov 28 - Dec 9)
