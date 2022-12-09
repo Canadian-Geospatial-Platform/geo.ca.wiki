@@ -42,5 +42,6 @@
 ## Demos 
 
 
-* Bounding Box demo (Sean) 
+* Bounding Box demo (Sean)
+* NRCan / CCMEO page and About Us page mock ups (Sean) 
 * Popularity filtering (Bo) 
