@@ -35,7 +35,7 @@
 | Xinli      | Updating / finishing STAC to GeoCore <br /> Demo STAC <br /> Work on lambda for similarity engine|
 | Chris      | User API <br /> API documentation up and published <br /> Translation API|
 | Dennis     | Single sign on   |
-| Joost      | Continue going through GitHub <br /> Lighthouse test  |
+| Joost      | Continue going through GitHub <br /> Lighthouse test  | ✅
 | Eleni      | Organizing GitHub ZenHub <br /> Geo.ca Roadmap |
  
 
