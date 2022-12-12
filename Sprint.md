@@ -29,8 +29,8 @@
 | Name       | Task          | Done        | Review Notes
 | ---------- | ------------- |------------ |------------ |
 | All        | n/a   |
-| Sean       | Update script for bounding boxes- update to Python 3.7 <br /> GeoBase Community - single page design <br /> FHIMP - sent off what is needed to Johann, follow ups to come   | ✅ Bounding box – completed except for WMS (needs to be tested on another computer) <br />
-| Bo         | pygeoapi - update <br /> Finishing up interviews for contractors and coordinating their work <br /> Bug fixes on the metadata details page |
+| Sean       | Update script for bounding boxes- update to Python 3.7 <br /> GeoBase Community - single page design <br /> FHIMP - sent off what is needed to Johann, follow ups to come   | ✅<br /> ✅ <br /> ✅| Bounding box – completed except for WMS (needs to be tested on another computer) <br /> CCMEO / NRCan / About us mock up pages  done | Still waiting on resources for GeoBase / FHIMP
+| Bo         | pygeoapi - update <br /> Finishing up interviews for contractors and coordinating their work <br /> Bug fixes on the metadata details page | ⬜<br /> ✅ <br /> ✅ | 
 | Pascal     | Modify Athena query lambda <br /> Sign in Canada - keep pushing forward   |
 | Xinli      | Updating / finishing STAC to GeoCore <br /> Demo STAC <br /> Work on lambda for similarity engine|
 | Chris      | User API <br /> API documentation up and published <br /> Translation API|
