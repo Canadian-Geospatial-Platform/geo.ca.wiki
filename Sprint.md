@@ -34,7 +34,7 @@
 | Pascal     | Modify Athena query lambda <br /> Sign in Canada - keep pushing forward   | ✅<br /> ✅ | Athena query improvement going well <br /> Gathering requirements needed for Sign-in Canada and reestablishing communication 
 | Xinli      | Updating / finishing STAC to GeoCore <br /> Demo STAC <br /> Work on lambda for similarity engine| ✅<br /> ✅ <br /> ✅ | STAC code updated <br /> STAC demo done <br /> Updating cloud formation scripts
 | Chris      | User API <br /> API documentation up and published <br /> Translation API| ✅ <br /> ⬜ | User API done, push the rest to next sprint 
-| Dennis     | Single sign on   | ✅ | waiting for the telework and AMS access for further works like registration, profile edit, password reset  
+| Dennis     | Single sign on   | ✅ | Waiting for the telework and AMS access for further works like registration, profile edit, password reset  
 | Joost      | Continue going through GitHub <br /> Lighthouse test  | ✅
 | Eleni      | Organizing GitHub ZenHub <br /> Geo.ca Roadmap | ✅
  
