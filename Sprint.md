@@ -45,3 +45,24 @@
 * Bounding Box demo (Sean)
 * NRCan / CCMEO page and About Us page mock ups (Sean) 
 * Popularity filtering (Bo) 
+
+
+# Sprint 1 (Nov 14 - 25)
+
+## Goals
+
+
+| Name       | Task       | Done          | Review Notes
+| ---------- | ------------- | ------------- | ----------- |
+| All        | 
+| Sean       | 
+| Bo         | 
+| Pascal     | 
+| Xinli      | 
+| Chris      | 
+| Joost      | 
+| Eleni      | 
+
+
+## Demos
+
