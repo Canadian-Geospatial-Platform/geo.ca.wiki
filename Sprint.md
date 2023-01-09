@@ -54,15 +54,17 @@
 
 | Name       | Task       | Done          | Review Notes
 | ---------- | ------------- | ------------- | ----------- |
-| All        | 
-| Sean       | 
-| Bo         | 
-| Pascal     | 
-| Xinli      | 
-| Chris      | 
-| Joost      | 
-| Eleni      | 
+| All        | N/A
+| Sean       | Out of office  |
+| Bo         | Content review for STAC  <br /> Filtering of STAC records – 2 items <br /> Bo will modify the lambda  <br /> Popularity filter continued – some potential roadblocks at security  <br /> Will work on geonetwork  | 
+| Pascal     | Sign in Canada work continued |
+| Xinli      | One day per week on geo.ca   <br /> Start the STAC metadata content review with content team <br /> Work on search filter for search on different metadata standards <br /> Prepare a UI mockup for Similarity Engine | 
+| Chris      | Popularity analytics for geo.ca <br /> Architecture API <br /> Translation API |
+| Dennis     | Sign-in Canada Configuration info from pascal  |
+| Joost      | GEO.ca repo fixed  <br /> Paperwork  <br /> Story map implementation |
+| Eleni      | Geocore / Geo.ca migration  <br /> GitHub organization  <br /> Sprint review presentation |
 
 
 ## Demos
-
+* GitHub / ZenHub overview for contractors (Eleni) 
+* GDAL/OGR Lambda (Bo)
