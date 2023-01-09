@@ -47,7 +47,7 @@
 * Popularity filtering (Bo) 
 
 
-# Sprint 1 (Dec 12 - 23)
+# Sprint 1 (Dec 12 - Jan 6)
 
 ## Goals
 
@@ -70,7 +70,7 @@
 * GDAL/OGR Lambda (Bo)
 
 
-# Sprint 1 (Dec 12 - 23)
+# Sprint 1 (Jan 9 - Jan 19)
 
 ## Goals
 
