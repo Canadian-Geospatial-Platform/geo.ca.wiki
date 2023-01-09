@@ -68,3 +68,22 @@
 ## Demos
 * GitHub / ZenHub overview for contractors (Eleni) 
 * GDAL/OGR Lambda (Bo)
+
+
+# Sprint 1 (Dec 12 - 23)
+
+## Goals
+
+| Name       | Task       | Done          | Review Notes
+| ---------- | ------------- | ------------- | ----------- |
+| All        | 
+| Sean       | 
+| Bo         | 
+| Pascal     | 
+| Xinli      | 
+| Chris      |
+| Dennis     | 
+| Joost      | 
+| Eleni      | 
+
+## Demos
