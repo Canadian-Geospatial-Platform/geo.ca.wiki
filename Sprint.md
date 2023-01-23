@@ -77,7 +77,7 @@
 | Name       | Task       | Done          | Review Notes
 | ---------- | ------------- | ------------- | ----------- |
 | All        | 
-| Sean       | 
+| Sean       | Onboarding/administration/coordination of contractors ✅  <br /> Design started on GeoBase/coordination  | ✅  <br /> ✅ | JSON's from S3 bucket for unique attributes to sort. 
 | Bo         | 
 | Pascal     | 
 | Xinli      | 
