@@ -2,16 +2,16 @@
 
 ## Goals
 
-| Name       | Task       | Done          | Review Notes
-| ---------- | ------------- | ------------- | ----------- |
-| All        | Release 1.0.5 on 14th   | :white_check_mark: | 
-| Sean       | Testing Python 3 scripts  <br /> Updating GeoBase Community  | ✅  <br /> ✅ | CCOG link and accordions added to GeoBase Community page
-| Bo         | Popularity user story <br /> pygeoapi - Needs to be written up | ✅  <br /> ✅ | Popularity user story ready in DEV 
-| Pascal     | Bring geocore translation lambda to prod   | ⬜ | Lambda was set up but schema changed so it needs to be adapted  
-| Xinli      | Write user story for STAC translation <br /> Write user story for similarity engine | ✅  <br /> ✅ 
-| Chris      | Community API done <br /> User dashboard | ✅  <br /> ⬜| Concern: information we have for geobase is complex – figuring out common fields is more difficult <br /> User dashboard will be done next sprint
-| Joost      | PMO reporting  | ✅ 
-| Eleni      | Organizing ZenHub | ✅ 
+| Name       | Task       | Review Notes |
+| ---------- | ------------- | ------------- |
+| All        | Release 1.0.5 on 14th   | 
+| Sean       | Testing Python 3 scripts  <br /> Updating GeoBase Community | CCOG link and accordions added to GeoBase Community page
+| Bo         | Popularity user story <br /> pygeoapi - Needs to be written up  | Popularity user story ready in DEV 
+| Pascal     | Bring geocore translation lambda to prod   | Lambda was set up but schema changed so it needs to be adapted  
+| Xinli      | Write user story for STAC translation <br /> Write user story for similarity engine  
+| Chris      | Community API done <br /> User dashboard | Concern: information we have for geobase is complex – figuring out common fields is more difficult <br /> User dashboard will be done next sprint
+| Joost      | PMO reporting  |  
+| Eleni      | Organizing ZenHub | 
 
 
 ## Demos
