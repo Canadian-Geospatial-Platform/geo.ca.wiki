@@ -13,6 +13,7 @@
 
 ### Search
 | Name       | Task       | Review Notes |
+| ---------- | ------------- | ------------- |
 | Bo         | Popularity user story <br /> pygeoapi - Needs to be written up  | Popularity user story ready in DEV 
 | Pascal     | Bring geocore translation lambda to prod   | Lambda was set up but schema changed so it needs to be adapted  
 | Xinli      | Write user story for STAC translation <br /> Write user story for similarity engine  
