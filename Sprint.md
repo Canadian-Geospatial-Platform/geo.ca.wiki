@@ -2,17 +2,20 @@
 
 ## Goals
 
+### GEO.ca 
+
 | Name       | Task       | Review Notes |
 | ---------- | ------------- | ------------- |
-| All        | Release 1.0.5 on 14th   | 
+| Joost      | PMO reporting  | 
+| Eleni      | Organizing ZenHub | 
 | Sean       | Testing Python 3 scripts  <br /> Updating GeoBase Community | CCOG link and accordions added to GeoBase Community page
+| Chris      | Community API done <br /> User dashboard | Concern: information we have for geobase is complex – figuring out common fields is more difficult <br /> User dashboard will be done next sprint
+
+### Search
+| Name       | Task       | Review Notes |
 | Bo         | Popularity user story <br /> pygeoapi - Needs to be written up  | Popularity user story ready in DEV 
 | Pascal     | Bring geocore translation lambda to prod   | Lambda was set up but schema changed so it needs to be adapted  
 | Xinli      | Write user story for STAC translation <br /> Write user story for similarity engine  
-| Chris      | Community API done <br /> User dashboard | Concern: information we have for geobase is complex – figuring out common fields is more difficult <br /> User dashboard will be done next sprint
-| Joost      | PMO reporting  |  
-| Eleni      | Organizing ZenHub | 
-
 
 ## Demos
 
