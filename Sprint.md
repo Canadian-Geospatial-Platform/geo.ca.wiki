@@ -74,16 +74,9 @@
 
 ## Goals
 
-| Name       | Task       | Done          | Review Notes
-| ---------- | ------------- | ------------- | ----------- |
-| All        | 
-| Sean       | Onboarding/administration/coordination of contractors <br /> Design started on GeoBase/coordination   <br /> JSON's from S3 bucket for unique attributes to | ✅ / ✅ / ✅| 
-| Bo         | 
-| Pascal     | 
-| Xinli      | 
-| Chris      |
-| Dennis     | 
-| Joost      | 
-| Eleni      | 
+### Sean 
+* Finish getting VScode to work with miniconda  
+* Onboarding, admin and budget 
+* GeoBase / CCMEO WP  
 
 ## Demos
