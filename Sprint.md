@@ -110,3 +110,33 @@
 * Filtering (Bo/John)  
 * UX Report (Vlad) 
 * Communities Workflow (Chris)
+
+
+# Sprint 1 (Jan 23 - Feb 6)
+
+## Goals
+
+### GEO.ca 
+| Name       | Task       | Review Notes |
+| ---------- | ------------- | ------------- | 
+| Joost      | Securing funding for this year – EIF / AppMod <br /> In Ottawa next week |
+| Eleni      | Onboarding contractors <br /> GitHub organization |
+| Sean       | Geobase design / implementation  <br /> JSON on the cloud to run scripts |
+| Chris      | Documentation for Feb release   |
+| Jared      | Clean up, search optimization, performance enhancement <br /> GeoBase pages <br /> SEO review, if there is time
+| Ravi       | Needs to be tasked by Chris 
+| Vlad       | Single page communities design <br /> Partner pages for content team   
+
+### Search 
+| Name       | Task       | Review Notes |
+| ---------- | ------------- | ------------- |
+| Bo         | Popularity filter – should be ready this week   
+| Pascal     | Indexing for  Google with Jared     |
+| Xinli      | Content review – STAC , will be addressing some of the concerns  <br /> Similarity engine  
+| Andrew     | Maintenance to delete old backups    <br /> Reaching out to ARash to move catalogue to AWS – discussing with him  
+| Dennis     | Working with Johann on geoview - details panel <br /> Bo search results work |
+| John       | Spatial filter   |
+| Hani       | Review the theme code and geo.ca repo  
+ 
+
+## Demos
