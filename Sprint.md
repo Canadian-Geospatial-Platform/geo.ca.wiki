@@ -31,16 +31,16 @@
 ## Goals
 
 ### GEO.ca 
-| Name       | Task          | Done        | Review Notes
-| ---------- | ------------- |------------ |------------ |
+| Name       | Task          | Review Notes
+| ---------- | ------------- |------------ |
 | Joost      | Continue going through GitHub <br /> Lighthouse test  
 | Eleni      | Organizing GitHub ZenHub <br /> Geo.ca Roadmap
 | Sean       | Update script for bounding boxes- update to Python 3.7 <br /> GeoBase Community - single page design <br /> FHIMP - sent off what is needed to Johann, follow ups to come   | Bounding box – completed except for WMS (needs to be tested on another computer) <br /> CCMEO / NRCan / About us mock up pages  done | Still waiting on resources for GeoBase / FHIMP
 | Chris      | User API <br /> API documentation up and published <br /> Translation API|  User API done, push the rest to next sprint 
 
 ### Search 
-| Name       | Task          | Done        | Review Notes
-| ---------- | ------------- |------------ |------------ |
+| Name       | Task          | Review Notes
+| ---------- | ------------- |------------ |
 | Bo         | pygeoapi - update <br /> Finishing up interviews for contractors and coordinating their work <br /> Bug fixes on the metadata details page | | Pygeoapi – hasn't had a chance to work on it yet <br /> Two interviews done <br /> Debugging issues for geonetwork <br /> Geocat contract approved 
 | Pascal     | Modify Athena query lambda <br /> Sign in Canada - keep pushing forward   | Athena query improvement going well <br /> Gathering requirements needed for Sign-in Canada and reestablishing communication 
 | Xinli      | Updating / finishing STAC to GeoCore <br /> Demo STAC <br /> Work on lambda for similarity engine | STAC code updated <br /> STAC demo done <br /> Updating cloud formation scripts
