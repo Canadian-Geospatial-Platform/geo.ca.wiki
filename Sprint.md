@@ -74,7 +74,8 @@
 
 ## Goals
 
-### Sean 
+### GEO.ca
+Sean 
 * Finish getting VScode to work with miniconda  
 * Onboarding, admin and budget 
 * GeoBase / CCMEO WP  
