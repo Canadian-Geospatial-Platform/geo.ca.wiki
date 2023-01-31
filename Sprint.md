@@ -58,19 +58,21 @@
 
 ## Goals
 
-
-| Name       | Task       | Done          | Review Notes
-| ---------- | ------------- | ------------- | ----------- |
-| All        | N/A
+### GEO.ca 
+| Name       | Task       | Review Notes |
+| ---------- | ------------- | ------------- | 
+| Joost      | GEO.ca repo fixed  <br /> Paperwork  <br /> Story map implementation |
+| Eleni      | Geocore / Geo.ca migration  <br /> GitHub organization  <br /> Sprint review presentation |
 | Sean       | Out of office  |
+| Chris      | Popularity analytics for geo.ca <br /> Architecture API <br /> Translation API |
+
+### Search 
+| Name       | Task       | Review Notes |
+| ---------- | ------------- | ------------- |
 | Bo         | Content review for STAC  <br /> Filtering of STAC records – 2 items <br /> Bo will modify the lambda  <br /> Popularity filter continued – some potential roadblocks at security  <br /> Will work on geonetwork  | 
 | Pascal     | Sign in Canada work continued |
 | Xinli      | One day per week on geo.ca   <br /> Start the STAC metadata content review with content team <br /> Work on search filter for search on different metadata standards <br /> Prepare a UI mockup for Similarity Engine | 
-| Chris      | Popularity analytics for geo.ca <br /> Architecture API <br /> Translation API |
 | Dennis     | Sign-in Canada Configuration info from pascal  |
-| Joost      | GEO.ca repo fixed  <br /> Paperwork  <br /> Story map implementation |
-| Eleni      | Geocore / Geo.ca migration  <br /> GitHub organization  <br /> Sprint review presentation |
-
 
 ## Demos
 * GitHub / ZenHub overview for contractors (Eleni) 
@@ -81,10 +83,30 @@
 
 ## Goals
 
-### GEO.ca
-Sean 
-* Finish getting VScode to work with miniconda  
-* Onboarding, admin and budget 
-* GeoBase / CCMEO WP  
+### GEO.ca 
+| Name       | Task       | Review Notes |
+| ---------- | ------------- | ------------- | 
+| Joost      | Away for retreat   <br /> Support for administrative |
+| Eleni      | Sprint review template <br /> GitHub organization  <br /> Onboarding contractors|
+| Sean       | Finish getting VScode to work with miniconda <br /> Onboarding, admin and budget <br /> GeoBase / CCMEO WP |
+| Chris      | Out of office |
+| Jared      | Debugging some issues <br /> Get acquainted with WP for geo.ca <br /> Working with Bit mockup once its ready <br /> Communities  
+| Ravi       | Recently onboarded  <br /> Reviewing code for geo.ca <br />  Needs to be tasked by Chris 
+| Vlad       | UX review with content  <br /> Will be sharing progress with steven  <br /> Finalize a version of findings to share with team  
+
+### Search 
+| Name       | Task       | Review Notes |
+| ---------- | ------------- | ------------- |
+| Bo         | Catalogue search filters with John  <br /> Onboarding Hani – tasking him with work   
+| Pascal     | Bo tasked Pascal with Open Search work   |
+| Xinli      | Content review for STAC  <br /> Similarity engine (push past Feb release – include it in the June release) | 
+| Andrew     | Deploying a build to staging and maybe prod after meeting with geocad later this week  <br /> Looking into what is clogging the catalogue
+| Dennis     | Working with Johann on geoview - details panel <br /> Waiting for vlad for design work <br /> Bo search results work |
+| John       | Popularity search filter |
+| Hani       | Onboarded this morning  <br /> Will be working with Bo, he will task him with some work  
+ 
 
 ## Demos
+* Filtering (Bo/John)  
+* UX Report (Vlad) 
+* Communities Workflow (Chris)
