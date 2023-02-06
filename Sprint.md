@@ -140,3 +140,8 @@
  
 
 ## Demos
+* GeoBase page design (Vlad)
+* GeoBase page implementation (Jared) 
+* CGDI Web Harvester (Chris)
+* FHIMP Wireframes (Jeffrey) 
+* User dashboard (Ravi)
