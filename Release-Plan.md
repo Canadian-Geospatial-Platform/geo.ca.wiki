@@ -1,0 +1,36 @@
+# Mar-2023
+<html>
+<body>
+<!--StartFragment-->
+
+## Infrastructure
+Date | Item
+-- | --
+Feb 21 | Release Planning
+Mar 9 | Pre-release check in  Infrastructure check list
+Mar 16 | Infrastructure feature freeze – everything going into the release needs to be ready in dev Infrastructure check list reviewed
+Mar 17-19 | Chris will confirm that everything works in stage
+Mar 20 | RFC submitted
+Mar 23 | Release
+
+<!--EndFragment-->
+</body>
+</html>
+
+
+## Content 
+<html>
+<body>
+<!--StartFragment-->
+
+Date | Item
+-- | --
+Feb 21 | Release Planning
+Mar 14 | Pre-release check in  Content check list
+Mar 21 | Content feature freeze – everything going into the release needs to be ready in dev Content check list reviewed
+Mar 22 | Chris will confirm that everything works in stage
+Mar 23 | Release
+
+<!--EndFragment-->
+</body>
+</html>
