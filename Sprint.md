@@ -4,12 +4,12 @@
 
 ### GEO.ca 
 
-| Name       | Task       | Review Notes |
-| ---------- | ------------- | ------------- |
+| Name       | Task       | 
+| ---------- | ------------- | 
 | Joost      | PMO reporting  | 
 | Eleni      | Organizing ZenHub | 
-| Sean       | Testing Python 3 scripts  <br /> Updating GeoBase Community | CCOG link and accordions added to GeoBase Community page
-| Chris      | Community API done <br /> User dashboard | Concern: information we have for geobase is complex – figuring out common fields is more difficult <br /> User dashboard will be done next sprint
+| Sean       | Testing Python 3 scripts  <br /> Updating GeoBase Community | 
+| Chris      | Community API done <br /> User dashboard | 
 
 ### Search
 | Name       | Task       | Review Notes |
