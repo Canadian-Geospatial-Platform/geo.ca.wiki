@@ -145,3 +145,35 @@
 * CGDI Web Harvester (Chris)
 * FHIMP Wireframes (Jeffrey) 
 * User dashboard (Ravi)
+
+
+# Sprint 1 (Feb 6 - Feb 17)
+
+## Goals
+
+### GEO.ca 
+| Name       | Task       | 
+| ---------- | ------------- |  
+| Sean       | Meetings / coordination with communities <br /> Bounding box scripts |
+| Jeffrey    | Implement changes required by FHIMP team <br /> Provincial pages need to decide on design <br /> Decide on the metadata page to include in the WordPress site and how it will sync with existing metadata page <br /> ongoing map updates (ex. footer) |
+| Chris      | CGDI web harvester cloud formations <br /> Need to push release items to stage <br /> Document parser - pushed to June  |
+| Jared      | Performance enhancements <br /> Site map ready to go <br /> About us page |
+| Ravi       | GeoCore User Dashboard 
+| Vlad       | CCMEO page - waiting on content team for feedback <br /> Partners page <br /> About us page 
+
+### Search 
+| Name       | Task       | 
+| ---------- | ------------- | 
+| Bo         | Pygeoapi <br /> Popularity / date filter |
+| Pascal     | Once cloud formations are done, will go back to OpenSearch  |
+| Xinli      | Lambda for similarity engine <br /> Waiting on STAC content review | 
+| Andrew     | Deployment to prod postponed due to NWT licensing |
+| Dennis     | Sign-in Canada <br /> Search results work with Bo  |
+| John       | Continue working on sorting / date / priority filter <br /> Spatial filter <br /> User dashboard review |
+| Hani       | Had meeting with Service Canada accessibility team <br /> Should have working demo by next Wednesday |
+
+## Demos
+* Popularity / date filter (Bo) 
+* Spatial filter (John) 
+* Lighthouse testing (Jared) 
+* GeoCore User Dashboard (Ravi) 
