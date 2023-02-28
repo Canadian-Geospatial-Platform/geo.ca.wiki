@@ -3,6 +3,16 @@
 <body>
 <!--StartFragment-->
 
+
+## Key Deliverables 
+
+•	Province and Territories pages
+•	Communities (FHIMP)
+•	GeoBase Initiative pages
+•	CCMEO Partner page
+•	Popularity and date filter
+•	NRCan/CCMEO and About Us pages 
+
 ## Infrastructure
 Date | Item
 -- | --
