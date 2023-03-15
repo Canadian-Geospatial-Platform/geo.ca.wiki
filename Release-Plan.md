@@ -8,27 +8,11 @@
 
 * Province and Territories pages
 * Communities (FHIMP)
-* GeoBase Initiative pages
 * CCMEO Partner page
 * Popularity and date filter
-* NRCan/CCMEO and About Us pages 
+ 
 
-## Infrastructure
-Date | Item
--- | --
-Feb 21 | Release Planning
-Mar 15 | Pre-release check in  Infrastructure check list
-Mar 16 | Infrastructure feature freeze – everything going into the release needs to be ready in dev Infrastructure check list reviewed
-Mar 17-19 | Chris will confirm that everything works in stage
-Mar 20 | RFC submitted
-Mar 23 | Release
-
-<!--EndFragment-->
-</body>
-</html>
-
-
-## Content 
+## Infrastructure / Content 
 <html>
 <body>
 <!--StartFragment-->
@@ -36,11 +20,11 @@ Mar 23 | Release
 Date | Item
 -- | --
 Feb 21 | Release Planning
-Mar 15 | Pre-release check in  Content check list
-Mar 24 | Content feature freeze – everything going into the release needs to be ready in dev Content check list reviewed
-Mar 25-26 | Chris will confirm that everything works in stage
-Mar 27 | RFC submitted
-Mar 30 | Release
+Mar 15 | Pre-release check in: verify check list
+Mar 20 | RFC submitted for the 29th (check list verified to ensure we can deliver on everything listed)
+Mar 23 | Feature freeze – everything going into the release needs to be ready in dev
+Mar 24 | Bo will confirm that everything works in stage
+Mar 29 | Release
 
 <!--EndFragment-->
 </body>
