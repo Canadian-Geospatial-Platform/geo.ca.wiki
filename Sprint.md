@@ -177,3 +177,31 @@
 * Spatial filter (John) 
 * Lighthouse testing (Jared) 
 * GeoCore User Dashboard (Ravi) 
+
+# Sprint 1 (Feb 20 - Mar 3)
+
+## Goals
+
+### GEO.ca 
+| Name       | Task       | 
+| ---------- | ------------- |  
+| Sean       | Bounding box <br /> Admin for Vlad / Jared <br /> CCMEO Partner page   |
+| Jeffrey    | FHIMP pages into prod for next week – waiting on review / FR translation   <br /> Provinces / territory pages |
+| Chris      | 57 geocore – mock ups for vlad   <br /> 58 geocore – streamline content release|
+| Jared      | 120 – revised theme   <br /> 106 – missing metadata <br /> 92 – lighthouse  |
+| Ravi       | GeoCore User Dashboard 
+| Vlad       | 122- Metadata 2.0 <br /> 90/91 - NRCan / CCMEO / About us pages 
+
+### Search 
+| Name       | Task       | 
+| ---------- | ------------- | 
+| Bo         | 29 app.geo caching search results <br /> Popularity / date filter |
+| Pascal     | 117 – text compression <br /> 81 - better faster search results  |
+| Xinli      | 132 - Support on backend for STAC <br /> 72 - Similarity Engine | 
+| Andrew     | Update to fix metadata, user info in the wrong state. Users cant edit metadata <br /> Google analytics change – coordinating RFC  |
+| Dennis     | Sign-in Canada <br /> GeoView |
+| John       | 132 – metadata standard filters |
+| Hani       | IT service group meeting – managed to fix most issues. Meeting again to fix rest of issues  
+
+## Demos
+*  
