@@ -1,4 +1,4 @@
-# Sprint 1 (Nov 14 - 25)
+# Sprint (Nov 14 - 25)
 
 ## Goals
 
@@ -26,7 +26,7 @@
 
 
 
-# Sprint 2 (Nov 28 - Dec 9)
+# Sprint (Nov 28 - Dec 9)
 
 ## Goals
 
@@ -54,7 +54,7 @@
 * Popularity filtering (Bo) 
 
 
-# Sprint 1 (Dec 12 - Jan 6)
+# Sprint (Dec 12 - Jan 6)
 
 ## Goals
 
@@ -79,7 +79,7 @@
 * GDAL/OGR Lambda (Bo)
 
 
-# Sprint 1 (Jan 9 - Jan 19)
+# Sprint (Jan 9 - Jan 19)
 
 ## Goals
 
@@ -112,7 +112,7 @@
 * Communities Workflow (Chris)
 
 
-# Sprint 1 (Jan 23 - Feb 6)
+# Sprint (Jan 23 - Feb 6)
 
 ## Goals
 
@@ -147,7 +147,7 @@
 * User dashboard (Ravi)
 
 
-# Sprint 1 (Feb 6 - Feb 17)
+# Sprint (Feb 6 - Feb 17)
 
 ## Goals
 
@@ -178,7 +178,7 @@
 * Lighthouse testing (Jared) 
 * GeoCore User Dashboard (Ravi) 
 
-# Sprint 1 (Feb 20 - Mar 3)
+# Sprint (Feb 21- Mar 3)
 
 ## Goals
 
@@ -205,3 +205,59 @@
 
 ## Demos
 *  
+
+# Sprint (Mar 6 - Mar 17)
+
+## Goals
+
+### GEO.ca 
+| Name       | Task       | 
+| ---------- | ------------- |  
+| Sean       | N/a |
+| Jeffrey    | FHIMP pages <br /> Provinces / territory pages |
+| Chris      | Release Streamlining |
+| Jared      | 120 – revised theme   <br /> 55 - Indexing <br /> 92 – lighthouse <br /> 90/91 - NRCan / CCMEO / About Us Pages |
+| Ravi       | N/a |
+| Vlad       | 122- Metadata 2.0 <br /> 862 - Discussion with Johann on next steps 
+
+### Search 
+| Name       | Task       | 
+| ---------- | ------------- | 
+| Bo         | 63 - Popularity / date filter |
+| Pascal     | 55 - Generate most recent site maps for app.geo.ca <br /> Sign-in Canada, push for final signature |
+| Xinli      | 72 - Similarity Engine | 
+| Andrew     | N/a  |
+| Dennis     | 55 - to help on this <br /> GeoView |
+| John       | 132 – metadata standard filters |  
+
+## Demos
+* STAC Filter (John) 
+* Geolocator API (David) 
+* Streamlined Release Process (Chris) 
+
+# Sprint (Mar 20 - Mar 31)
+
+## Goals
+
+### GEO.ca 
+| Name       | Task       | 
+| ---------- | ------------- |  
+| Sean       | Bounding Box  <br /> Coordination for Vlad and Jared |
+| Jeffrey    | FHIMP pages getting ready for release, should be QA'd by Wednesday <br /> Provinces / territory pages |
+| Chris      | N /a |
+| Jared      | 120 – revised theme   <br /> Reviewing items for release |
+| Ravi       | User Dashboard <br /> 55 Saved Search <br /> 56 Saved Record |
+| Vlad       | 122- Metadata 2.0 <br /> 862 - Updating wireframe
+
+### Search 
+| Name       | Task       | 
+| ---------- | ------------- | 
+| Bo         | 63 - Popularity / date filter <br /> Spatial temporal filter mock-up (feedback required) |
+| Pascal     | 55 - SEO <br /> Sign-in Canada, checklist to finalize |
+| Xinli      | 72 - Similarity Engine, UI for search and similarity engine | 
+| Andrew     | N/a  |
+| Dennis     | 55 - SEO work with PAscal <br /> GeoView <br /> Sign -in Canada |
+| John       | 132 – metadata standard filters |  
+
+## Demos
+* STAC Filter Mock Up (John / Bo) 
