@@ -1,3 +1,32 @@
+# Jun-2023
+<html>
+<body>
+<!--StartFragment-->
+
+
+## Key Deliverables 
+
+## Infrastructure
+<html>
+<body>
+<!--StartFragment-->
+
+Date | Item
+-- | --
+Apr 26th | Release Planning
+May 24th | Pre-release check in  Infrastructure check list
+June 1st | Infrastructure feature freeze – everything going into the release needs to be ready in dev Infrastructure check list reviewed
+June 5-6th | Bo will confirm that everything is in STAGE
+June 7-8th | QA / QC full day
+June 9th | RFC submitted for June 15-16th
+June 15th | Release
+June 19th | Release debrief
+
+<!--EndFragment-->
+</body>
+</html>
+
+
 # Mar-2023
 <html>
 <body>
