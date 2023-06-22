@@ -261,3 +261,52 @@
 
 ## Demos
 * STAC Filter Mock Up (John / Bo) 
+
+
+# Sprint (Apr 3 - Apr 14)
+
+## Goals
+
+### GEO.ca 
+<html>
+<body>
+<!--StartFragment-->
+
+Name | Task
+-- | --
+Sean | Bounding box  Vlad / Jared  Working with content for what belongs on geo.ca
+Chris | Away until Thursday
+Jeffrey | FHIMP pages last min changes  P/T FHIMP pages
+Jared | FHIMP Page styling  SEO Review
+Vlad |  Out of office
+
+<!--EndFragment-->
+</body>
+</html>
+
+### Search 
+| Name       | Task       | 
+| ---------- | ------------- | 
+<html>
+<body>
+<!--StartFragment-->
+
+Bo | Caching  Minor fixes to code to make more efficient (noticed some issues during release)  Looking into auto-deployment – make sure this works for next release
+-- | --
+Pascal |  
+Xinli | Away on vacation for 6 weeks
+Andrew | Redmine / docker  Bo/Andrew met with Jose about catalogue issues – will be working on this with Bo to test in pre-production
+Dennis | GeoView mostly  Working with pascal on SEO, metadata, search results  Sign in Canada
+John |  
+
+<!--EndFragment-->
+</body>
+</html>
+
+## Demos
+* n/a
+
+
+
+
+
