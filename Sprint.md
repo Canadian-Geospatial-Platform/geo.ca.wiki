@@ -285,14 +285,13 @@ Vlad |  Out of office
 </html>
 
 ### Search 
-| Name       | Task       | 
-| ---------- | ------------- | 
 <html>
 <body>
 <!--StartFragment-->
 
-Bo | Caching  Minor fixes to code to make more efficient (noticed some issues during release)  Looking into auto-deployment – make sure this works for next release
+Name | Task
 -- | --
+Bo | Caching  Minor fixes to code to make more efficient (noticed some issues during release)  Looking into auto-deployment – make sure this works for next release
 Pascal |  
 Xinli | Away on vacation for 6 weeks
 Andrew | Redmine / docker  Bo/Andrew met with Jose about catalogue issues – will be working on this with Bo to test in pre-production
@@ -302,7 +301,6 @@ John |  
 <!--EndFragment-->
 </body>
 </html>
-
 ## Demos
 * n/a
 
