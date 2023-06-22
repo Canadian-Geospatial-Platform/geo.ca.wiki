@@ -414,22 +414,100 @@ Jared King | #153 - Convert Shortcodes to   Elementor   Widgets   #158 - Improve
 
 
 ### Search 
-<html>
+<html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=PowerPoint.Slide>
+<meta name=Generator content="Microsoft PowerPoint 15">
+<style>
+<!--tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+td
+	{padding-top:1.0px;
+	padding-right:1.0px;
+	padding-left:1.0px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:18.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;}
+.oa1
+	{border-top:1.0pt solid #A5A5A5;
+	border-right:1.0pt solid #A5A5A5;
+	border-bottom:2.0pt solid #A5A5A5;
+	border-left:1.0pt solid #A5A5A5;
+	vertical-align:top;
+	padding-bottom:3.6pt;
+	padding-left:7.2pt;
+	padding-top:3.6pt;
+	padding-right:7.2pt;}
+.oa2
+	{border-top:2.0pt solid #A5A5A5;
+	border-right:1.0pt solid #A5A5A5;
+	border-bottom:1.0pt solid #A5A5A5;
+	border-left:1.0pt solid #A5A5A5;
+	background:#F0F0F0;
+	mso-pattern:auto none;
+	vertical-align:top;
+	padding-bottom:3.6pt;
+	padding-left:7.2pt;
+	padding-top:3.6pt;
+	padding-right:7.2pt;}
+.oa3
+	{border:1.0pt solid #A5A5A5;
+	vertical-align:top;
+	padding-bottom:3.6pt;
+	padding-left:7.2pt;
+	padding-top:3.6pt;
+	padding-right:7.2pt;}
+.oa4
+	{border:1.0pt solid #A5A5A5;
+	background:#F0F0F0;
+	mso-pattern:auto none;
+	vertical-align:top;
+	padding-bottom:3.6pt;
+	padding-left:7.2pt;
+	padding-top:3.6pt;
+	padding-right:7.2pt;}
+-->
+</style>
+</head>
+
 <body>
 <!--StartFragment-->
 
-Name | Task
+
+
+Name | Priorities
 -- | --
-Bo | RFC for FHIMP release  ID lambda – almost done, recreated in python
-Pascal | n/a - reach out to him later
-Xinli | Catching up on STAC and metadate filters  Similarity engine  Will meet with Bo about June release
-Andrew | Finished prep for Redmine migration – switch will happen may 23rd
-John | App.geo.ca refactoring
+Bo Lu | #29   - Add caching to geo and id lambda functions using ephemeral storage   -Testing deployment on staging    -Review of all June release   functions on app.geo.ca including #133 spatial-temporal filtering and #70   STAC collections and items
+Pascal Vautour | #84 – Sign-in Canada – Communication /   coordination    #1096 - Geolocator API
+Xinli Cai | #70 – STAC on Geo.ca – now on   dev/staging
+John Weng | #18 – app.geo.ca refactoring
+
+
 
 <!--EndFragment-->
 </body>
+
 </html>
 
+
 ## Demos
-* n/a
+* Geolocator API (Pascal)
+* Site Footer (Jared)
+* STAC (Xinli)
 
