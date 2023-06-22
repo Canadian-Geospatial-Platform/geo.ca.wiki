@@ -348,4 +348,88 @@ John | Merge STAC filter – prepare for June release  Issue 18 – geo.ca ref
 * Performance updates (Jared)
 
 
+# Sprint (May 1 - May 12)
+
+## Goals
+
+### GEO.ca 
+<html>
+<body>
+<!--StartFragment-->
+
+Name | Task
+-- | --
+Sean | New direction for bounding boxes – can't use cloud 9 or lambda, need new solution  Continue work with Vlad and Jared
+Chris | Clearing s3 bucket on every commit  Open search / cloud formations
+Jeffrey | FHIMP P/T pages, interactive pages
+Jared | SEO review  Elementor template  Testing for simply static
+Vlad | Future UX priotities  862 – continue work on this  Style guide  Meeting with content team for geo.ca UX approach
+
+<!--EndFragment-->
+</body>
+</html>
+
+### Search 
+<html>
+<body>
+<!--StartFragment-->
+
+Name | Task
+-- | --
+Bo | RFC for FHIMP release  ID lambda – almost done, recreated in python
+Pascal | n/a - reach out to him later
+Xinli | Catching up on STAC and metadate filters  Similarity engine  Will meet with Bo about June release
+Andrew | Finished prep for Redmine migration – switch will happen may 23rd
+John | App.geo.ca refactoring
+
+<!--EndFragment-->
+</body>
+</html>
+
+## Demos
+* n/a
+
+
+# Sprint (May 29  - June 9)
+
+## Goals
+
+### GEO.ca 
+
+
+Name | Task
+-- | --
+Sean Eagles | #64   – Bounding box – cloud set up & performance metrics on speed and size of   data to create bounding boxes
+Jeffrey Ashton | #179 - Canada Flood Map Inventory page
+Chris Melnick MacDonald | OpenSearch Architecture and integration   testing
+Vlad Gulyy | #173 – UX Planning    #144 - Style Guide for GEO.ca   #862 and #1027 – Review the   feedback and decide on next steps
+Jared King | #153 - Convert Shortcodes to   Elementor   Widgets   #158 - Improve and expand the site   footer – reviewed / tested footer on staging    #174 – Reviewed & tested, screen   recording provided
+
+
+
+<!--EndFragment-->
+</body>
+
+</html>
+
+
+### Search 
+<html>
+<body>
+<!--StartFragment-->
+
+Name | Task
+-- | --
+Bo | RFC for FHIMP release  ID lambda – almost done, recreated in python
+Pascal | n/a - reach out to him later
+Xinli | Catching up on STAC and metadate filters  Similarity engine  Will meet with Bo about June release
+Andrew | Finished prep for Redmine migration – switch will happen may 23rd
+John | App.geo.ca refactoring
+
+<!--EndFragment-->
+</body>
+</html>
+
+## Demos
+* n/a
 
