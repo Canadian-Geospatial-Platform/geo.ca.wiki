@@ -301,10 +301,55 @@ John |  
 <!--EndFragment-->
 </body>
 </html>
+
 ## Demos
 * n/a
 
 
+# Sprint (Apr 17 - Apr 28)
+
+## Goals
+
+### GEO.ca 
+<html>
+<body>
+<!--StartFragment-->
+
+Name | Task
+-- | --
+Sean | Contract bid to be done Thursday  Jared / Vlad tasking  Bounding boxes
+Chris | Open Search research for June release
+Jeffrey | FHIMP P/T pages – demo'd it and need to make some reviews
+Jared | SEO Review  Working with Sean to re-align priorities
+Vlad | 862 -  Workshop prep
+
+<!--EndFragment-->
+</body>
+</html>
+
+<!--EndFragment-->
+</body>
+</html>
+
+### Search 
+<html>
+<body>
+<!--StartFragment-->
+
+Name | Task
+-- | --
+Bo |  OOO
+Pascal | Sign in Canada- should be good for June release  GeoLocator API
+Xinli |  OOO
+Andrew |  OOO
+John | Merge STAC filter – prepare for June release  Issue 18 – geo.ca refactoring
+
+<!--EndFragment-->
+</body>
+</html>
+
+## Demos
+* Performance updates (Jared)
 
 
 
