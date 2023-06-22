@@ -415,9 +415,6 @@ Jared King | #153 - Convert Shortcodes to   Elementor   Widgets   #158 - Improve
 
 ### Search 
 
-<body>
-<!--StartFragment-->
-
 Name | Task
 -- | --
 Bo Lu | #29   - Add caching to geo and id lambda functions using ephemeral storage   -Testing deployment on staging    -Review of all June release   functions on app.geo.ca including #133 spatial-temporal filtering and #70   STAC collections and items
