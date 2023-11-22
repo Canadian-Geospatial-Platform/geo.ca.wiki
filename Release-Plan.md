@@ -3,14 +3,14 @@
 
 <!--StartFragment-->
 
-Date | Item
+Item | Date
 -- | --
-Oct 30 | Release Planning
-Nov 3 - Dec 10 | Development
-Dec 11 | Feature freeze 
-Dec 11-15 | QA / QC
-Dec 13 | RFC submitted 
-Dec 18-19 | Release
+Release Planning | Oct 30 
+Development | Nov 3 - Dec 10  
+Feature freeze | Dec 11  
+QA / QC | Dec 11-15 
+RFC submitted | Dec 13  
+Release | Dec 18-19 
 
 
 <!--EndFragment-->
