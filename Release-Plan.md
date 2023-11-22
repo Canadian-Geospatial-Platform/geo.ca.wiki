@@ -1,16 +1,16 @@
-# v.1.1.1 Aug-2023
+# v.1.3.0
 
 
 <!--StartFragment-->
 
 Date | Item
 -- | --
-Jun 26th | Release Planning
-Aug 8th | Pre-release check in Infrastructure check list
-Aug 18th | Feature freeze – everything going into the release needs to be ready in dev 
-Aug 21-22nd | Confirm that everything is in STAGE
-Aug 18th | RFC submitted for June 15-16th
-Aug 23rd | Release
+Oct 30 | Release Planning
+Nov 3 - Dec 10 | Development
+Dec 11 | Feature freeze 
+Dec 11-15 | QA / QC
+Dec 13 | RFC submitted 
+Dec 18-19 | Release
 
 
 <!--EndFragment-->
