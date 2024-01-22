@@ -1,16 +1,16 @@
-# v.1.3.0
+# v.1.3.1
 
 
 <!--StartFragment-->
 
 Item | Date
 -- | --
-Release Planning | Oct 30 
-Development | Nov 3 - Dec 10  
-Feature freeze | Dec 11  
-QA / QC | Dec 11-15 
-RFC submitted | Dec 13  
-Release | Dec 18-19 
+Release Planning | Jan 22
+Development | Jan 22 - Feb 7 
+Feature freeze | Feb 7 
+QA / QC | Feb 7 - Feb 9
+RFC submitted | Feb 7 
+Release | Feb 12-13 
 
 
 <!--EndFragment-->
