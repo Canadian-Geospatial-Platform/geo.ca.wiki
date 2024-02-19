@@ -5,12 +5,12 @@
 
 Item | Date
 -- | --
-Release Planning | Jan 22
-Development | Jan 22 - Feb 7 
-Feature freeze | Feb 7 
-QA / QC | Feb 7 - 9
-RFC submitted | Feb 7 
-Release | Feb 12-13 
+Release Planning | Feb 19
+Development | Feb 19 - Mar 20
+Feature freeze | Mar 20 
+QA / QC | Mar 20 - 25
+RFC submitted | Mar 20
+Release | Mar 26 - 27
 
 
 <!--EndFragment-->
